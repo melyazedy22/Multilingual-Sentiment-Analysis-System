@@ -5,7 +5,8 @@ Supports both Arabic (MARBERT, 2-class) and English (DistilBERT, 3-class) models
 Run:
     uvicorn api:app --host 0.0.0.0 --port 8000 --reload
 
-Swagger UI:  http://localhost:8000/docs
+Swagger UI (Local):  http://localhost:8000/docs
+Swagger UI (Live):   https://sentiment-api-tegy.azurewebsites.net/docs
 """
 
 import os

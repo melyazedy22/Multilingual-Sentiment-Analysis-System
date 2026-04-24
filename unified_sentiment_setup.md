@@ -45,7 +45,8 @@ Opens at **http://localhost:8501**
 cd "e:\University\Graduation Project\AI\Sentiment Analysis project"
 uvicorn api:app --host 0.0.0.0 --port 8000 --reload
 ```
-Swagger at **http://localhost:8000/docs**
+Swagger (Local): **http://localhost:8000/docs**
+Swagger (Live): **[https://sentiment-api-tegy.azurewebsites.net/docs](https://sentiment-api-tegy.azurewebsites.net/docs)**
 
 ---
 

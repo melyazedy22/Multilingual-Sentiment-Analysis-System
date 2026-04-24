@@ -13,7 +13,17 @@ Unified sentiment analysis system combining **two independent models** that serv
 
 > **Different class counts are fully supported.** Each model is loaded independently with its own tokenizer, weights, and label mapping. The application routes text to the correct model and returns results using that model's classes.
 
+
 ---
+
+## 🌐 Live Deployment
+
+The API is live and publicly accessible on Azure:
+- **Interactive Swagger UI:** [https://sentiment-api-tegy.azurewebsites.net/docs](https://sentiment-api-tegy.azurewebsites.net/docs)
+- **Base URL:** `https://sentiment-api-tegy.azurewebsites.net`
+
+---
+
 
 ## 📂 Project Structure
 
@@ -70,8 +80,9 @@ streamlit run app.py
 uvicorn api:app --host 0.0.0.0 --port 8000 --reload
 ```
 
-- Swagger UI at `http://localhost:8000/docs`
-- ReDoc at `http://localhost:8000/redoc`
+- Swagger UI (Local): `http://localhost:8000/docs`
+- Swagger UI (Live): [https://sentiment-api-tegy.azurewebsites.net/docs](https://sentiment-api-tegy.azurewebsites.net/docs)
+- ReDoc: `http://localhost:8000/redoc`
 
 #### API Endpoints
 
