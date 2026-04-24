@@ -1,0 +1,20 @@
+# ── Core ML ──
+transformers[torch]
+torch
+accelerate
+
+# ── API / Web ──
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+
+# ── Data & Training (for notebook) ──
+datasets
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+wordcloud
+evaluate

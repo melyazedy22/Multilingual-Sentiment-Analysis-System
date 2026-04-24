@@ -1,0 +1,13 @@
+transformers[torch]
+datasets
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+accelerate
+wordcloud
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
